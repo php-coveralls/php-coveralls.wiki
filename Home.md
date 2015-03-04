@@ -1,3 +1,3 @@
 Welcome to the php-coveralls wiki!
 
-- [Troubleshooting](../Troubleshooting)
+- [Troubleshooting](../wiki/Troubleshooting)
